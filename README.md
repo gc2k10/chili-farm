@@ -48,7 +48,12 @@ Keep water away from electronics. Verify voltage levels, pump driver compatibili
 
 See the [development roadmap](docs/roadmap.md). Contributions and feedback are welcome through GitHub Issues. Please do not include credentials or private infrastructure details.
 
-## License and support
+## License
 
-Licensed under the [MIT License](LICENSE). Optional support: [Buy Me a Coffee](https://buymeacoffee.com/gc2k10f). No payment is required to view this repository.
+Licensed under the [MIT License](LICENSE).
 
+## Support my work
+
+Semeio is my main project and the focus of my ongoing work. If you enjoy my open-source projects, explore [Semeio](https://www.semeio.eu/), share it with others, and help shape its development with your feedback.
+
+For questions, bug reports, and contributions to this repository, please use GitHub Issues and pull requests.
