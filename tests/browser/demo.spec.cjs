@@ -59,7 +59,7 @@ test('presentation and dashboard navigation work in both directions', async ({ p
   await expect(page).toHaveURL(/\/about\.html$/);
   await expect(page.getByRole('heading', { name: 'Project status', exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: 'View source code', exact: true })).toHaveAttribute('href', brand.repository);
-  await expect(page.getByRole('link', { name: 'Buy Me a Coffee', exact: true })).toHaveAttribute('href', 'https://buymeacoffee.com/gc2k10f');
+  await expect(page.getByRole('link', { name: 'Support our projects via SEMEIO', exact: true })).toHaveAttribute('href', 'https://www.semeio.eu/support/');
   await page.getByRole('link', { name: 'Explore interactive demo', exact: true }).click();
   await expect(page.getByLabel('Period')).toBeVisible();
 });
